@@ -2,9 +2,7 @@
   "name": "nicoverse-api",
   "main": "src/index.js",
   "compatibility_date": "2025-01-01",
-  "ai": {
-    "binding": "AI"
-  },
+  "ai": { "binding": "AI" },
   "vars": {
     "MODEL": "@cf/google/gemma-4-26b-a4b-it",
     "ALLOWED_ORIGIN": "https://nicoverse.pages.dev"
@@ -13,13 +11,8 @@
     {
       "name": "LIMITER",
       "namespace_id": "1001",
-      "simple": {
-        "limit": 10,
-        "period": 60
-      }
+      "simple": { "limit": 10, "period": 60 }
     }
   ],
-  "observability": {
-    "enabled": true
-  }
+  "observability": { "enabled": true }
 }
